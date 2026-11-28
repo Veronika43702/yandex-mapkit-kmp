@@ -1,4 +1,5 @@
 # Yandex MapKit KMP SDK
+Based on [SuLG-ik/yandex-mapkit-kmp](https://github.com/SuLG-ik/yandex-mapkit-kmp)
 
 [![Kotlin](https://img.shields.io/badge/kotlin-2.1.21-blue.svg?logo=kotlin)](http://kotlinlang.org)
 [![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-v1.8.0-blue)](https://github.com/JetBrains/compose-multiplatform)
